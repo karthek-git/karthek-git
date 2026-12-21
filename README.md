@@ -1,5 +1,6 @@
 ### Hi, I'm Karthik 👋
 **AI Transformation & ML Engineering** · Munich, Germany.
+
 Working on LLMs, multimodal agents, and on-device AI.
 
 - 🔭 **Currently:** Working Student in AI Transformation @ Allianz | Master's student in Munich
